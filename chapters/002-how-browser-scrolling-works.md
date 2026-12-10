@@ -81,7 +81,7 @@ Sticky behavior depends on its ancestors and layout. An ancestor with certain `o
 
 1. `innerHeight` stays roughly the same unless the window changes; `scrollY` increases when you move down the document.
 2. Yes. Both edges are inside the viewport.
-3. Yes, the first  - actually none of its area is inside when the viewport ends at 700. Since `rect.top` is 730, it is below the viewport. The simple check returns false.
+3. No. Its top edge is at 730 pixels, below the viewport's 700-pixel bottom edge, so none of the element is visible. The simple check returns false.
 
 ## Challenge: make a visibility note
 
