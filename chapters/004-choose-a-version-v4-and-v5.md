@@ -8,7 +8,7 @@ By the end, you can tell which Locomotive Scroll API a code sample uses, choose 
 
 Locomotive Scroll v5 is a substantial rewrite built on Lenis. Old tutorials often target v4. Some ideas are similar, but setup, markup, scrolling internals, and available attributes differ. A code sample can look plausible and still do nothing if it belongs to another major version.
 
-The official v5 release notes call out these v4 features as removed or changed in v5: `data-scroll-container`, `data-scroll-section`, `data-scroll-sticky`, `data-scroll-delay`, `data-scroll-direction`, `data-scroll-target`, the ModularJS integration, and the custom scrollbar. For sticky layouts, v5 guidance is to use CSS `position: sticky`. Always consult the documentation for the exact version in your package file.
+The v5 rewrite removed or changed several v4 features, including `data-scroll-container`, `data-scroll-section`, `data-scroll-sticky`, `data-scroll-direction`, `data-scroll-target`, the ModularJS integration, and the custom scrollbar. **Version detail:** `data-scroll-delay` was absent in early v5 releases, but the current v5.1 docs reintroduced it with updated behavior. This is a good example of why migration advice must be checked against the exact installed release. For sticky layouts, v5 guidance is to use CSS `position: sticky`.
 
 | Concern | Legacy v4 tutorials | Current v5 line |
 | --- | --- | --- |
@@ -16,6 +16,7 @@ The official v5 release notes call out these v4 features as removed or changed i
 | Typical setup | Often passes an element and options to the constructor | Quick start uses `new LocomotiveScroll()` |
 | Container/section attributes | Common in examples | Not required; removed in v5 |
 | Sticky effect | May use a library attribute | Use CSS sticky positioning |
+| Delay/trailing motion | v4 delay behavior | Absent in early v5; available again with updated behavior in current v5.1 |
 | Scrollbar | Some setups use a custom scrollbar | Native scrollbar |
 | Migration | Keep old APIs only if staying on v4 | Follow the official migration guide |
 
